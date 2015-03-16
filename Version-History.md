@@ -1,3 +1,17 @@
+### Current Version
+
+#### Craftable Spawners 3.x by crazysnailboy
+
+##### v3.0-pre1 for Minecraft 1.8 (2015.03.16)
+First commit by crazysnailboy.
+* Updated code to compile against Minecraft Forge 11.14.1.1336
+* Created simple JSON models for item rendering
+* Added spawners for new mobs since 1.6.4
+* Added ability to set NBT data on spawners, allowing for separate Skeleton and Wither Skeleton spawners
+
+
+### Previous Versions
+
 This mod is forked from Craftable-Spawners v2.0.3 for Minecraft 1.6.4 by TheBoo, based on an original work by MightyPork.
 
 
