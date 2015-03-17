@@ -27,7 +27,7 @@ The list of available spawners, and the items used to craft them, is as follows:
 * Mooshroom: Mushroom
 * Pig: Raw Porkchop
 * Ocelot: Milk Bucket
-* Rabbit: **none**
+* Rabbit: Rabbit Hide
 * Sheep: Wool
 * Squid: Ink Sac
 * Wolf: Bone
@@ -40,11 +40,11 @@ The list of available spawners, and the items used to craft them, is as follows:
 ###### Hostile Mobs
 * Cave Spider: String
 * Creeper: Gunpowder
-* Elder Guardian: **none**
+* Elder Guardian: Prismarine Crystals
 * Enderman: Ender Pearl
 * Endermite: **none**
-* Guardian: **none**
-* Killer Rabbit: **none**
+* Guardian: Prismarine Shard
+* Killer Rabbit: Rabbit Foot
 * Silverfish: Raw Fish
 * Skeleton: Arrow
 * Slime: Slime Ball
